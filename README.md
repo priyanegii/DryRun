@@ -1,128 +1,62 @@
 # DryRun
+### See It. Trace It. Understand It.
 
-**See It. Trace It. Understand It.**
+**DryRun** is an interactive programming learning platform designed to help students understand coding through explanations, visualizations and hands-on practice.
 
-DryRun is an interactive programming learning platform made to help students learn coding in an easy and practical way. It covers programming basics, conditional statements, loops, functions, OOP, data structures, algorithms and many other concepts.
-
-Students can understand topics through visualizations, write and run code in different programming languages, solve coding problems and check their progress.
-
-> **Status:** In Development | College Project
+The platform aims to make programming easier by allowing students to learn concepts, write and execute code, solve problems, understand how programs work step by step, and track their learning progress.
 
 ---
 
-## Table of Contents
+## About the Project
 
-1. Overview
-2. Features
-3. Learning Topics
-4. Supported Programming Languages
-5. Screenshots
-6. How It Works
-7. Project Architecture
-8. Technology Stack
-9. Project Structure
-10. Database Design
-11. API Overview
-12. Getting Started
-13. Roadmap
-14. Contributing
-15. License
-16. Author
+Learning programming is not just about writing code. Students also need to understand how code works, how different concepts are connected, and how to find and correct mistakes.
+
+DryRun aims to bring these learning activities together in one platform. Instead of only reading explanations or watching tutorials, students will be able to interact with code, explore programming concepts visually and practise writing programs.
+
+The platform will cover programming fundamentals, object-oriented programming, data structures, algorithms and other important programming topics.
 
 ---
 
-## 1. Overview
+## Features
 
-Learning programming is not just about reading code or remembering syntax. Students also need to understand how a program works and what happens when it runs.
+DryRun is being developed with the following features:
 
-DryRun aims to make this process easier by bringing learning, coding and practice together in one place.
+- **Learning Modules:** Simple explanations and examples for different programming concepts.
+- **Code Visualization:** Step-by-step visualization of how code executes, including variables, loops, conditions and algorithms.
+- **Multi-Language Code Editor:** A coding environment where students can write and execute programs in different programming languages.
+- **Coding Practice:** Topic-wise programming questions to help students improve their coding skills.
+- **Online Code Evaluation:** Automatic checking of submitted programs using test cases.
+- **Debugging Practice:** Exercises that help students identify and understand errors in programs.
+- **Code Comparison:** Compare different approaches to solving the same programming problem.
+- **Progress Tracking:** Track completed lessons, solved questions and overall learning progress.
+- **Personalized Learning:** Recommend learning topics and practice questions based on student performance.
+- **Achievements and Leaderboard:** Encourage regular practice through achievements and friendly competitions.
+- **Admin Panel:** Manage learning content, programming questions, test cases and user information.
 
-With DryRun, students can:
+---
 
-- Learn different programming concepts through simple explanations.
-- Watch how code and algorithms work through visualizations.
-- Write and execute programs in different languages.
-- Practise coding questions based on different topics.
-- Find mistakes and understand errors in their code.
-- Track their learning progress.
+## Learning Topics
 
-The main aim is to help students understand programming instead of just memorizing code.
-
-## 2. Features
-
-### Learning Section
-- Simple explanations of programming concepts.
-- Topic-wise lessons for beginners and advanced learners.
-- Examples for better understanding.
-- Visual explanations of important concepts.
-- Practice questions linked to each topic.
-
-### Interactive Visualizer
-- Step-by-step code execution.
-- Visual representation of variables and their values.
-- Play, pause, next, previous and restart controls.
-- Speed control for animations.
-- Highlighting of the current code line.
-- Simple explanations of each execution step.
-- Visualizations for loops, conditions, functions, arrays, data structures and algorithms.
-
-### Coding Playground
-- Write and run code in different programming languages.
-- Code editor with syntax highlighting.
-- Input and output section.
-- Display compilation errors and runtime errors.
-- Test programs with custom inputs.
-- Edit and run code whenever needed.
-
-### Practice Section
-- Topic-wise coding questions.
-- Different difficulty levels.
-- Sample input and output.
-- Automatic checking of submitted answers.
-- Hidden test cases for evaluation.
-- Submission history.
-
-### Debugging Practice
-- Understand common programming errors.
-- Find mistakes in sample programs.
-- Practise correcting code.
-- Learn how to improve program logic.
-
-### User Progress
-- Track completed topics.
-- View solved coding questions.
-- Check performance in different topics.
-- View learning history.
-- Daily learning activity and achievements.
-
-### Admin Section
-- Add and update learning topics.
-- Manage coding questions.
-- Add test cases and solutions.
-- Manage users and learning content.
-
-## 3. Learning Topics
-
-DryRun aims to cover programming from the basics to advanced concepts.
+DryRun aims to cover a wide range of programming topics, including:
 
 | Category | Topics |
 |---|---|
-| Programming Basics | Variables, data types, operators and input/output |
-| Control Statements | If-else, switch and nested conditions |
-| Loops | For, while, do-while and nested loops |
-| Functions | Function creation, parameters, return values and recursion |
-| Arrays and Strings | One-dimensional arrays, multidimensional arrays and string operations |
-| OOP | Classes, objects, inheritance, polymorphism and encapsulation |
-| Pointers and Memory | Pointers, references and memory concepts |
-| Data Structures | Linked lists, stacks, queues, trees, graphs and hashing |
-| Algorithms | Searching, sorting, recursion, greedy methods and dynamic programming |
-| Problem Solving | Logic building, debugging and coding challenges |
+| Programming Basics | Syntax, variables, data types and operators |
+| Control Statements | Conditional statements and decision-making |
+| Loops | For, while and do-while loops |
+| Functions | Function creation, parameters and recursion |
+| Arrays and Strings | Array operations and string handling |
+| Object-Oriented Programming | Classes, objects, inheritance and polymorphism |
+| Memory Concepts | Pointers and memory management |
+| Data Structures | Arrays, linked lists, stacks, queues, trees and graphs |
+| Algorithms | Searching, sorting and other algorithms |
+| Problem Solving | Logical thinking, debugging and coding challenges |
 
-More topics can be added as the project grows.
+---
 
-## 4. Supported Programming Languages
+## Supported Programming Languages
 
-The initial plan is to support these programming languages:
+The platform is planned to support multiple programming languages so students can practise using the language they are comfortable with.
 
 - C
 - C++
@@ -131,261 +65,153 @@ The initial plan is to support these programming languages:
 - JavaScript
 - C#
 
-Each language will have its own compiler or runtime setup. Students will be able to select a language, write code and execute it through the coding playground.
-
 More languages may be added in future versions.
 
-## 5. Screenshots
+---
 
-Screenshots will be added here once the first working version of the platform is ready.
+## How DryRun Works
 
-| Learning Section | Coding Playground |
-|---|---|
-| Add screenshot here | Add screenshot here |
+DryRun will connect learning, visualization and coding practice in one place.
 
-| Visualizer | Progress Dashboard |
-|---|---|
-| Add screenshot here | Add screenshot here |
+For example, when a student learns about a loop:
 
-## 6. How It Works
+1. The student reads a simple explanation of the loop.
+2. The student views an example program.
+3. The platform shows how the loop executes step by step.
+4. The student can modify the code and run it.
+5. The student solves related practice questions.
+6. The platform evaluates the solution and updates learning progress.
 
-DryRun connects learning with practical coding.
+This approach helps students understand both the concept and its practical use.
 
-For example, when a student learns about a conditional statement:
+---
 
-1. The student opens the topic and reads its explanation.
-2. The platform shows an example program.
-3. The student starts the visualization.
-4. The current code line and variable values are shown.
-5. The student can move forward or backward to understand each step.
-6. The student writes their own program in the coding playground.
-7. The program is executed and the output is displayed.
-8. The student can solve related questions to test their understanding.
+## Technology Stack
 
-The same idea will be used for other programming topics, data structures and algorithms.
-
-## 7. Project Architecture
-
-DryRun will have a frontend, backend, database and separate code execution system.
-
-```text
-                 DRYRUN
-                    |
-             Frontend
-          HTML, CSS, JavaScript
-                    |
-                 Backend
-              Java + Spring Boot
-                    |
-       -----------------------------
-       |             |             |
-    Learning     Visualization   User System
-     Module        Module        & Progress
-       |             |             |
-       -----------------------------
-                    |
-             Coding System
-                    |
-          Code Execution Engine
-                    |
-       -----------------------------
-       |      |      |      |       |
-       C     C++   Java  Python   Other
-       -----------------------------
-                    |
-              MySQL Database
-```
-
-The frontend will handle the pages and user interaction. The backend will manage learning content, users, progress and code submissions. The code execution system will handle programs written in different languages.
-
-## 8. Technology Stack
+The following technologies are planned for the project. The final stack may change during development.
 
 | Part | Technology |
 |---|---|
 | Frontend | HTML, CSS, JavaScript |
 | Backend | Java, Spring Boot |
 | Database | MySQL |
-| Database Connectivity | Spring Data JPA / Hibernate |
 | Code Editor | Monaco Editor or CodeMirror |
 | Code Execution | Language-specific compilers and runtimes |
-| Execution Isolation | Docker-based sandbox |
-| API Communication | REST APIs |
-| Build Tool | Maven |
+| Execution Isolation | Docker-based sandboxing |
+| API | REST API |
 | Testing | JUnit |
+| Build Tool | Maven |
 
-*The final technologies may change as development continues.*
+---
 
-## 9. Project Structure
+## Project Architecture
 
-The following is the planned folder structure. It may change as more features are added.
+DryRun will be divided into different parts to keep the project organised.
+
+- **Frontend:** Provides the user interface for lessons, visualizations, coding and practice.
+- **Backend:** Handles user accounts, learning content, submissions and progress.
+- **Database:** Stores user information, lessons, questions, test cases and submission records.
+- **Visualization Module:** Processes code execution steps and presents them visually.
+- **Code Execution Module:** Runs submitted programs using the required language-specific environment.
+- **Evaluation Module:** Checks program output against test cases and displays results.
+
+---
+
+## Project Structure
+
+The project is expected to follow a structure similar to this:
 
 ```text
 DryRun/
-|
-|-- backend/
-|   |-- src/main/java/com/dryrun/
-|   |   |-- controller/
-|   |   |-- service/
-|   |   |-- model/
-|   |   |-- repository/
-|   |   |-- learning/
-|   |   |-- visualization/
-|   |   |-- judge/
-|   |   |-- progress/
-|   |   |-- security/
-|   |
-|   |-- src/main/resources/
-|   |-- src/test/
-|   |-- pom.xml
-|
-|-- frontend/
-|   |-- css/
-|   |-- js/
-|   |-- images/
-|   |-- pages/
-|
-|-- judge-worker/
-|   |-- language-runners/
-|
-|-- database/
-|   |-- schema.sql
-|
-|-- documentation/
-|   |-- diagrams/
-|   |-- screenshots/
-|
-|-- README.md
-|-- .gitignore
+│
+├── frontend/
+│   ├── pages/
+│   ├── styles/
+│   ├── scripts/
+│   └── assets/
+│
+├── backend/
+│   ├── controllers/
+│   ├── services/
+│   ├── models/
+│   └── repositories/
+│
+├── code-execution/
+│   ├── runners/
+│   ├── evaluators/
+│   └── sandbox/
+│
+├── database/
+│
+├── documentation/
+│
+└── README.md
 ```
 
-## 10. Database Design
+---
 
-Some of the main database tables planned for DryRun are:
+## Development Plan
 
-| Table | Purpose |
-|---|---|
-| users | Stores user details |
-| topics | Stores programming topics |
-| lessons | Stores lesson content |
-| examples | Stores example programs |
-| problems | Stores coding questions |
-| test_cases | Stores test cases for questions |
-| submissions | Stores submitted code and results |
-| progress | Stores user learning progress |
-| achievements | Stores user achievements |
+The project will be developed in stages:
 
-The database may be updated as new features are added.
+- [ ] **Phase 1 – Project Setup:** Set up the repository, basic application structure and development environment.
+- [ ] **Phase 2 – Learning Section:** Develop programming lessons, explanations and examples.
+- [ ] **Phase 3 – Visualization:** Build interactive visualizations for programming concepts and algorithms.
+- [ ] **Phase 4 – Code Playground:** Add the code editor and support for multiple programming languages.
+- [ ] **Phase 5 – Practice and Evaluation:** Develop coding challenges, test cases and automatic evaluation.
+- [ ] **Phase 6 – User Features:** Add progress tracking, achievements and personalized learning.
+- [ ] **Phase 7 – Final Integration:** Connect all modules, test the platform and improve the user experience.
 
-## 11. API Overview
+*The checkboxes will be updated as development progresses.*
 
-These are some planned API endpoints. They may change during development.
+---
 
-| Method | Endpoint | Purpose |
-|---|---|---|
-| POST | /api/auth/register | Create an account |
-| POST | /api/auth/login | User login |
-| GET | /api/topics | Get all learning topics |
-| GET | /api/topics/{id} | Get topic details |
-| GET | /api/lessons/{id} | Get lesson content |
-| GET | /api/languages | Get supported languages |
-| POST | /api/execute | Run a program |
-| GET | /api/problems | Get coding questions |
-| POST | /api/submissions | Submit code for evaluation |
-| GET | /api/progress | Get user progress |
+## Getting Started
 
-## 12. Getting Started
+The project is currently under development. Setup instructions will be added once the initial application structure and development environment are ready.
 
-### Requirements
-
-Before running the project, the following tools will be needed:
-
-- Java Development Kit (JDK)
-- Maven
-- MySQL
-- Git
-- A modern web browser
-- Required compilers and runtimes for supported languages
-
-### Installation
+To clone the repository:
 
 ```bash
-# Clone the repository
 git clone https://github.com/priyanegii/dryrun.git
-
-# Open the project folder
-cd dryrun
 ```
 
-The remaining setup steps, including database configuration and running the frontend and backend, will be added once the initial version is ready.
+---
 
-## 13. Roadmap
+## Future Scope
 
-### Phase 1: Project Setup
-- [ ] Create the basic project structure.
-- [ ] Set up frontend and backend.
-- [ ] Connect the database.
-- [ ] Create user registration and login.
+Some improvements that may be considered in later versions include:
 
-### Phase 2: Learning Section
-- [ ] Add programming fundamentals.
-- [ ] Add conditional statements and loops.
-- [ ] Add functions and recursion.
-- [ ] Add arrays, strings and OOP concepts.
-- [ ] Add topic-wise explanations and examples.
+- More programming languages and learning topics.
+- Additional visualizations for complex programming concepts.
+- More coding challenges and practice sets.
+- Improved learning recommendations.
+- Additional debugging and code analysis tools.
+- More interactive learning activities.
 
-### Phase 3: Visualization
-- [ ] Create the step-by-step visualization system.
-- [ ] Add variable tracking.
-- [ ] Add loop and conditional visualizations.
-- [ ] Add function and recursion visualizations.
-- [ ] Add data structure and algorithm visualizations.
+---
 
-### Phase 4: Coding Playground
-- [ ] Create the code editor.
-- [ ] Add C and C++ support.
-- [ ] Add Java and Python support.
-- [ ] Add JavaScript and C# support.
-- [ ] Add input and output handling.
+## Contributing
 
-### Phase 5: Practice and Evaluation
-- [ ] Add coding questions.
-- [ ] Add different difficulty levels.
-- [ ] Add automatic code evaluation.
-- [ ] Add test cases and submission history.
-- [ ] Add debugging practice.
-
-### Phase 6: Final Features
-- [ ] Add progress tracking.
-- [ ] Add user dashboard.
-- [ ] Add admin panel.
-- [ ] Test all major features.
-- [ ] Improve the design and user experience.
-
-## 14. Contributing
-
-This is a college project, and suggestions and improvements are welcome.
+Contributions and suggestions are welcome as the project develops.
 
 If you want to contribute:
 
 1. Fork the repository.
-2. Create a new branch for your changes.
+2. Create a new branch.
 3. Make your changes.
-4. Commit and push your work.
-5. Open a Pull Request.
-
-## 15. License
-
-A license will be added after deciding how the project source code will be shared.
-
-## 16. Author
-
-**Priya Negi**
-
-B.Tech Computer Science and Engineering  
-Graphic Era (Deemed to be University), Dehradun
-
-GitHub: [@priyanegii](https://github.com/priyanegii)
+4. Submit a pull request.
 
 ---
 
-**DryRun – See It. Trace It. Understand It.**
+## License
+
+A license will be added after the project team decides how the source code will be shared and used.
+
+---
+
+## Author
+
+**DryRun Development Team**
+
+*See It. Trace It. Understand It.*
